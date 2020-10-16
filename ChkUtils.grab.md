@@ -4,12 +4,12 @@
 
 Grabs a string between two strings.
 
-## **Parameters** 
-### **s : str**
+## Parameters 
+### s : str
 The base string.
-### **first : str**
+### first : str
 The first string to match.
-### **last : str**
+### last : str
 The last string to match.
 
 ## Returns: str
