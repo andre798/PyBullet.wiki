@@ -1,6 +1,6 @@
 # Captcha.solveCaptcha
 
-`solveCaptcha(self, ss, test, data, name, log_id, timeout=120)`
+`solveCaptcha(ss, test, data, name, log_id, timeout=120)`
 
 Decodes a captcha using the 2Captcha API.
 
