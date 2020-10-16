@@ -2,7 +2,7 @@
 
 `graball(s, first, last)`
 
-Grabs a list of strings between all occurences of two strings.
+Grabs a list of strings between all occurrences of two strings.
 
 ## Parameters 
 ### s : str
