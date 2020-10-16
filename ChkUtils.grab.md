@@ -1,6 +1,6 @@
 # ChkUtils.grab
 
-`grab(self, s, first, last)`
+`grab(s, first, last)`
 
 Grabs a string between two strings.
 
