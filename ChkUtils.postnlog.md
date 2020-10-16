@@ -2,7 +2,7 @@
 
 `postnlog(ss, lnk, filename, name, log_id, headers=None, data=None, json=None, cookies=None, timeout=120)`
 
-Checks if a string is in JSON format.
+Sends a POST request to a given link.
 
 ## Parameters
 ### ss : requests object
