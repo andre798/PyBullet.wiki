@@ -1,6 +1,6 @@
 Welcome to the PyBullet wiki! 
 
-In this page you find an overview of all PyBullet's objects, functions and methods. 
+In this page you find an overview of all PyBullet's objects, functions and methods. These are meant to be auxiliary tools that can speed up the process of webscraping.
 
 - [ChkUtils](https://github.com/andre798/PyBullet/wiki/ChkUtils)
   - [Inheritance](https://github.com/andre798/PyBullet/wiki/ChkUtils#inheritance)
